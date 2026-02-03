@@ -1,0 +1,26 @@
+{"timestamp": "10:18:06.662", "elapsed_s": 3, "frame": 193, "type": "asteroid shot"}
+{"timestamp": "10:18:06.663", "elapsed_s": 3, "frame": 193, "type": "asteroid split"}
+{"timestamp": "10:18:08.805", "elapsed_s": 5, "frame": 326, "type": "asteroid shot"}
+{"timestamp": "10:18:09.705", "elapsed_s": 6, "frame": 382, "type": "asteroid shot"}
+{"timestamp": "10:18:10.075", "elapsed_s": 6, "frame": 405, "type": "asteroid shot"}
+{"timestamp": "10:18:10.076", "elapsed_s": 6, "frame": 405, "type": "asteroid split"}
+{"timestamp": "10:18:12.512", "elapsed_s": 9, "frame": 556, "type": "asteroid shot"}
+{"timestamp": "10:18:12.512", "elapsed_s": 9, "frame": 556, "type": "asteroid split"}
+{"timestamp": "10:18:12.786", "elapsed_s": 9, "frame": 573, "type": "asteroid shot"}
+{"timestamp": "10:18:12.786", "elapsed_s": 9, "frame": 573, "type": "asteroid split"}
+{"timestamp": "10:18:13.077", "elapsed_s": 9, "frame": 591, "type": "asteroid shot"}
+{"timestamp": "10:18:13.078", "elapsed_s": 9, "frame": 591, "type": "asteroid split"}
+{"timestamp": "10:18:15.435", "elapsed_s": 11, "frame": 737, "type": "asteroid shot"}
+{"timestamp": "10:18:15.435", "elapsed_s": 11, "frame": 737, "type": "asteroid split"}
+{"timestamp": "10:18:17.003", "elapsed_s": 13, "frame": 834, "type": "asteroid shot"}
+{"timestamp": "10:18:17.295", "elapsed_s": 13, "frame": 852, "type": "asteroid shot"}
+{"timestamp": "10:18:17.295", "elapsed_s": 13, "frame": 852, "type": "asteroid split"}
+{"timestamp": "10:18:18.612", "elapsed_s": 15, "frame": 934, "type": "asteroid shot"}
+{"timestamp": "10:18:18.613", "elapsed_s": 15, "frame": 934, "type": "asteroid split"}
+{"timestamp": "10:18:19.383", "elapsed_s": 15, "frame": 961, "type": "asteroid shot"}
+{"timestamp": "10:18:19.383", "elapsed_s": 15, "frame": 961, "type": "asteroid split"}
+{"timestamp": "10:18:19.496", "elapsed_s": 15, "frame": 961, "type": "asteroid shot"}
+{"timestamp": "10:18:19.496", "elapsed_s": 15, "frame": 961, "type": "asteroid split"}
+{"timestamp": "10:18:19.898", "elapsed_s": 16, "frame": 961, "type": "asteroid shot"}
+{"timestamp": "10:18:19.898", "elapsed_s": 16, "frame": 961, "type": "asteroid split"}
+{"timestamp": "10:18:20.041", "elapsed_s": 16, "frame": 961, "type": "player_hit"}
